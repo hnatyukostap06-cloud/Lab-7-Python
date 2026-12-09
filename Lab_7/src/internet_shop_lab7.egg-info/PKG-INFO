@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: internet-shop-lab7
-Version: 0.1.0
-Summary: Лабораторна робота №7, варіант 3: інтернет-магазин
-Requires-Python: >=3.10
-Requires-Dist: SQLAlchemy>=2
-Requires-Dist: alembic>=1
-Requires-Dist: pytest>=8
